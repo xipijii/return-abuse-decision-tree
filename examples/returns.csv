@@ -1,0 +1,4 @@
+days_to_return,return_reason,item_returned_opened,return_packaging_intact,photo_evidence_provided
+12,Defective/Broken,1,1,1
+12,Defective/Broken,1,0,1
+4,Item Not Received,0,1,0
