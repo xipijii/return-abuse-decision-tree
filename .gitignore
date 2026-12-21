@@ -1,0 +1,13 @@
+/results/
+*.csv
+!examples/returns.csv
+*.zip
+*.rds
+*.RData
+*.Rhistory
+.Rproj.user/
+.Ruserdata
+.Renviron
+.Rprofile
+.DS_Store
+Rplots.pdf
