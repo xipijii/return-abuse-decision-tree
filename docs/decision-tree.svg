@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640" role="img" aria-labelledby="title desc">
+  <title id="title">Which returns enter the review queue?</title>
+  <desc id="desc">A decision tree using return timing, stated reason, item condition and packaging to flag returns for manual review.</desc>
+  <rect width="960" height="640" fill="#f7f9fb"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="bold" text-anchor="middle" fill="#142f48" font-size="16">
+    <text x="24" y="42" font-size="26" text-anchor="start">Which returns enter the review queue?</text>
+    <text x="25" y="72" font-weight="normal" text-anchor="start" fill="#496478">Start with the number of days to return and follow the Yes or No branches.</text>
+    <path d="M151 281H168 M803 127H168V435H213" stroke="#829eaf" fill="none" stroke-width="1.5"/>
+    <text x="174" y="120" text-anchor="start" fill="#496478" font-size="14">Yes</text>
+    <text x="174" y="428" text-anchor="start" fill="#496478" font-size="14">No</text>
+    <path d="M329 435H342 M392 260H342V510H392" stroke="#829eaf" fill="none" stroke-width="1.5"/>
+    <text x="348" y="253" text-anchor="start" fill="#496478" font-size="14">Yes</text>
+    <text x="348" y="503" text-anchor="start" fill="#496478" font-size="14">No</text>
+    <path d="M570 260H585 M803 203H585V317H633" stroke="#829eaf" fill="none" stroke-width="1.5"/>
+    <text x="591" y="196" text-anchor="start" fill="#496478" font-size="14">Yes</text>
+    <text x="591" y="310" text-anchor="start" fill="#496478" font-size="14">No</text>
+    <path d="M763 317H766 M803 279H766V355H803" stroke="#829eaf" fill="none" stroke-width="1.5"/>
+    <text x="772" y="272" text-anchor="start" fill="#496478" font-size="14">No</text>
+    <text x="772" y="348" text-anchor="start" fill="#496478" font-size="14">Yes</text>
+    <path d="M570 510H585 M803 431H585V545H633" stroke="#829eaf" fill="none" stroke-width="1.5"/>
+    <text x="591" y="424" text-anchor="start" fill="#496478" font-size="14">No</text>
+    <text x="591" y="538" text-anchor="start" fill="#496478" font-size="14">Yes</text>
+    <path d="M763 545H766 M803 507H766V583H803" stroke="#829eaf" fill="none" stroke-width="1.5"/>
+    <text x="772" y="500" text-anchor="start" fill="#496478" font-size="14">Yes</text>
+    <text x="772" y="576" text-anchor="start" fill="#496478" font-size="14">No</text>
+    <rect x="23" y="249" width="128" height="64" fill="#142f48" stroke="#142f48"/>
+    <text x="87" y="276" fill="#ffffff">More than</text>
+    <text x="87" y="296" fill="#ffffff">30 days?</text>
+    <rect x="213" y="403" width="116" height="64" fill="#ffffff" stroke="#acc1cd"/>
+    <text x="271" y="430" fill="#142f48">Within</text>
+    <text x="271" y="450" fill="#142f48">5 days?</text>
+    <rect x="392" y="228" width="178" height="64" fill="#ffffff" stroke="#acc1cd"/>
+    <text x="481" y="255" fill="#142f48">Accidental Order or</text>
+    <text x="481" y="275" fill="#142f48">Item Not Received?</text>
+    <rect x="392" y="478" width="178" height="64" fill="#ffffff" stroke="#acc1cd"/>
+    <text x="481" y="515" fill="#142f48">Item opened?</text>
+    <rect x="633" y="285" width="130" height="64" fill="#ffffff" stroke="#acc1cd"/>
+    <text x="698" y="312" fill="#142f48">Packaging</text>
+    <text x="698" y="332" fill="#142f48">intact?</text>
+    <rect x="633" y="513" width="130" height="64" fill="#ffffff" stroke="#acc1cd"/>
+    <text x="698" y="540" fill="#142f48">Packaging</text>
+    <text x="698" y="560" fill="#142f48">intact?</text>
+    <rect x="803" y="103" width="134" height="48" fill="#fbe9de"/>
+    <text x="870" y="132" fill="#994016">Review</text>
+    <rect x="803" y="179" width="134" height="48" fill="#fbe9de"/>
+    <text x="870" y="208" fill="#994016">Review</text>
+    <rect x="803" y="255" width="134" height="48" fill="#fbe9de"/>
+    <text x="870" y="284" fill="#994016">Review</text>
+    <rect x="803" y="331" width="134" height="48" fill="#def2ed"/>
+    <text x="870" y="360" fill="#006859">No flag</text>
+    <rect x="803" y="407" width="134" height="48" fill="#def2ed"/>
+    <text x="870" y="436" fill="#006859">No flag</text>
+    <rect x="803" y="483" width="134" height="48" fill="#def2ed"/>
+    <text x="870" y="512" fill="#006859">No flag</text>
+    <rect x="803" y="559" width="134" height="48" fill="#fbe9de"/>
+    <text x="870" y="588" fill="#994016">Review</text>
+  </g>
+</svg>
